@@ -5,7 +5,12 @@ A short third-person action game for the Mac, made with Unreal Engine 5.9 and Cl
 ![The scarecrow in the snowy village](Docs/images/village.jpg)
 
 **Just want to play?** Download the Mac app from [Releases](../../releases). It is free. You need an Apple chip (M1 or later) and macOS 14 or later; 16 GB of memory is advised. The trailer is there too.
-The app is not registered with Apple, so the first time macOS stops it: open System Settings > Privacy & Security, scroll down and click **Open Anyway**.
+
+**Your Mac will block it the first time**, because the app isn't registered with Apple. To play it:
+
+1. Open the app once. macOS says it can't check it. Click **Done**, not Move to Trash.
+2. Open **System Settings > Privacy & Security** and scroll down to the line about Halloween Revolt.
+3. Click **Open Anyway** and confirm. After that it opens normally.
 
 Arrow keys walk, Space slashes, Esc pauses and quits. Slash twice, then slash with an arrow held for one of four finishing moves. When the snow turns red, step out of it.
 
