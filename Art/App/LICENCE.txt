@@ -1,0 +1,27 @@
+HALLOWEEN REVOLT
+A free game. Licence for people who play it.
+
+1. You may install and play this game, and share unchanged copies of it, for free.
+2. You may not take it apart to reuse the art, sounds or engine code inside it. The source code that
+   the author wrote is available separately under the MIT licence.
+3. The game is provided "as is", without warranty of any kind, express or implied, including fitness for
+   a particular purpose. To the greatest extent the law allows, neither the author nor Epic Games, Inc. nor
+   any other supplier is liable for any claim, damages or other liability that arises from the game or its use.
+4. Epic Games makes no warranty about the game or about Unreal Engine as used in it, disclaims all
+   liability for them, and owes you no support. The author is solely responsible for the game.
+
+CREDITS
+
+Halloween Revolt uses Unreal(R) Engine. Unreal(R) is a trademark or registered trademark of Epic Games, Inc.
+in the United States of America and elsewhere.
+Unreal(R) Engine, Copyright 1998 - 2026, Epic Games, Inc. All rights reserved.
+Epic Games did not make, sponsor or endorse this game.
+
+Houses:             Fantasy Medieval Village Houses, by karaman (Fab)
+Snow, street, fence: Quixel Megascans (Fab)
+Trees:              Norway Spruce and Nordmann Fir, Megaplants (Fab)
+Elf movements:      based on Unreal Engine's template animations
+Characters and title art: made for this game with image and 3D generators
+
+Portions of this software are copyright (c) The FreeType Project (www.freetype.org). All rights reserved.
+Other open source parts of Unreal Engine are listed at https://www.unrealengine.com/ under their own licences.

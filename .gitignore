@@ -1,0 +1,46 @@
+# Unreal's own output
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+*.xcworkspace
+*.xcodeproj
+.DS_Store
+__pycache__/
+
+# Copied from your Unreal install by Setup/setup.py: Epic's licence does not allow publishing it
+Config/
+Content/Characters/
+Content/Input/
+Content/LevelPrototyping/
+Content/ThirdPerson/
+Content/Variant_*/
+Content/__External*/
+Source/*.Target.cs
+Source/HalloweenRevolt/HalloweenRevolt*
+Source/HalloweenRevolt/Variant_*/
+
+# Made from Epic's recordings on your Mac
+Art/SoundSource/
+Art/Sound/
+Content/Art/Sound/elf[!s]*
+Content/Art/Sound/hero*
+Content/Art/Sound/boss*
+
+# From your own Fab account: Fab's licence does not allow passing the files on
+Art/Fab/
+Content/Fab/
+Content/Megaplant_Library/
+Content/Art/Houses/
+Content/Art/Snow/
+
+# Made by the tools
+Art/Generated/*_rigged.*
+Art/Generated/*_color.png
+Art/Generated/*_roughness.png
+Art/Generated/hero_glow.png
+Art/Generated/scythe_*.png
+Art/Generated/terrain.json
+Content/Trailer/
+Trailer/

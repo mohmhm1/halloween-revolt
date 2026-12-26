@@ -1,0 +1,17 @@
+HALLOWEEN REVOLT
+
+You need a Mac with an Apple chip (M1 or later) and macOS 14 or later. 16 GB of memory is advised.
+
+THE FIRST TIME YOU OPEN IT
+This free game is not registered with Apple, so macOS will stop it the first time.
+1. Move "Halloween Revolt" to your Applications folder and double-click it. macOS says it can't check it. Click Done.
+2. Open System Settings, then Privacy & Security. Scroll down to the line about Halloween Revolt and click Open Anyway.
+3. Confirm. From then on it opens with a double-click.
+Only do this for a copy that you got from the author's own page.
+
+HOW TO PLAY
+Arrow keys    walk
+Space         slash. Two slashes, then a third with an arrow held gives different finishing moves
+Esc           pause, restart or quit
+
+Beat three waves of elves, then Santa. When the snow turns red, step out of it.
